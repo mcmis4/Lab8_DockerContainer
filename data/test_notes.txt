@@ -1,0 +1,26 @@
+LAB 8 - LOCAL TEST RESULTS
+Date: December 13, 2026
+
+PASS: Docker container started successfully.
+PASS: FastAPI application startup completed.
+PASS: GET /health returned HTTP 200.
+PASS: Health response reported healthy.
+PASS: Swagger documentation was accessible.
+PASS: POST /joke returned a valid joke.
+PASS: POST /card/draw returned the 7 of Diamonds.
+PASS: Missing webhook token returned HTTP 401.
+PASS: Invalid webhook token returned HTTP 401.
+PASS: Valid webhook token accepted.
+PASS: Bind-mounted data directory contains API output files.
+PASS: Bind-mounted logs directory contains application logs.
+
+BLOCKED: Live Cisco device testing and configuration backups.
+Cisco DevNet sandbox provisioning failures prevented
+access to current Catalyst 8000v and 9000v credentials.
+Docker image build: PASSED (exit code 0).
+Ansible playbook syntax check: PASSED.
+Cisco IOS and network collections: INSTALLED.
+Inventory contains cat8k and cat9k.
+Data and logs bind mounts: VERIFIED.
+Backup endpoint implementation: VERIFIED.
+Live device backups: BLOCKED by Cisco DevNet sandbox provisioning errors.
