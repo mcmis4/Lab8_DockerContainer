@@ -1,0 +1,17 @@
+{
+    "success": true,
+    "deck_id": "7w6g6vrjin04",
+    "cards": [
+        {
+            "code": "7D",
+            "image": "https://deckofcardsapi.com/static/img/7D.png",
+            "images": {
+                "svg": "https://deckofcardsapi.com/static/img/7D.svg",
+                "png": "https://deckofcardsapi.com/static/img/7D.png"
+            },
+            "value": "7",
+            "suit": "DIAMONDS"
+        }
+    ],
+    "remaining": 51
+}

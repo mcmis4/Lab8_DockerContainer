@@ -1,0 +1,23 @@
+LAB 8 - CISCO DEVNET SANDBOX ACCESS ISSUE
+Date: December 13, 2026
+
+Affected environments:
+- Catalyst 8000v Always On
+- Catalyst 9000v Always On
+
+Both environments experienced provisioning or access
+issues despite repeated reservation attempts.
+
+The Catalyst 9000v reservation displayed:
+"Sandbox ran into an error and stopped working."
+
+The Cisco portal instructed the user to end the
+reservation and try again.
+
+Local Docker, FastAPI, webhook authentication,
+and non-device API testing were successful.
+
+Live network testing and Ansible configuration
+backup verification remain blocked by sandbox access.
+
+No successful backup results have been fabricated.

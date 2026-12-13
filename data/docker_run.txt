@@ -1,0 +1,39 @@
+﻿CONTAINER ID   IMAGE                    COMMAND                  CREATED       STATUS          PORTS                      NAMES
+51cd500568bb   lab8-automation:latest   "uvicorn src.app:app???"   4 hours ago   Up 12 minutes   127.0.0.1:8000->8000/tcp   lab8-automation
+INFO:     172.17.0.1:32822 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48378 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48378 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41536 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41536 - "GET /openapi.json HTTP/1.1" 200 OK
+SECURITY_VALIDATION=PASS
+WEBHOOK_RECEIVED=/joke
+JOKE_API_CALLED
+RAW_SAVED=joke.json
+INFO:     172.17.0.1:51522 - "POST /joke HTTP/1.1" 200 OK
+SECURITY_VALIDATION=FAIL
+INFO:     172.17.0.1:42838 - "POST /joke HTTP/1.1" 401 Unauthorized
+SECURITY_VALIDATION=FAIL
+INFO:     172.17.0.1:48324 - "POST /joke HTTP/1.1" 401 Unauthorized
+docker : INFO:     Shutting down
+At line:1 char:1
++ docker logs --tail 30 lab8-automation 2>&1 | Out-File -Append -Encodi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Shutting down:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]
+/usr/local/lib/python3.11/site-packages/netmiko/tplink/tplink_jetstream.py:6: CryptographyDeprecationWarning: DSA is deprecated and support
+will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import DSAParameterNumbers
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+SERVER_STARTED
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+SECURITY_VALIDATION=PASS
+WEBHOOK_RECEIVED=/card/draw
+CARD_API_CALLED
+RAW_SAVED=card.json
+INFO:     172.17.0.1:46648 - "POST /card/draw HTTP/1.1" 200 OK
